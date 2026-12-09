@@ -17,6 +17,83 @@
       --brown: #63351e;
       --green: #3f8d48
     }
+    .secao-vestimenta {
+    padding: 35px 20px;
+    margin: 25px auto;
+    max-width: 950px;
+    background: linear-gradient(135deg, #fff1dc, #f9d9a6);
+    border: 4px solid #b87942;
+    border-radius: 25px;
+    text-align: center;
+    color: #57351f;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+
+.vestimenta-conteudo h2 {
+    color: #9b4b20;
+    font-size: 2rem;
+    margin: 12px 0;
+}
+
+.vestimenta-conteudo p {
+    line-height: 1.7;
+    font-size: 1.05rem;
+}
+
+.vestimenta-detalhe {
+    font-size: 2rem;
+}
+
+.imagem-vestimenta {
+    display: block;
+    width: 100%;
+    max-width: 850px;
+    height: auto;
+    margin: 25px auto;
+    border: 5px solid #fff;
+    border-radius: 18px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+}
+
+.vestimenta-dicas {
+    background: #fffaf0;
+    padding: 20px;
+    border-radius: 18px;
+    margin-top: 20px;
+    text-align: left;
+}
+
+.vestimenta-dicas h3 {
+    color: #9b4b20;
+    text-align: center;
+}
+
+.vestimenta-dicas ul {
+    list-style: none;
+    padding: 0;
+}
+
+.vestimenta-dicas li {
+    padding: 8px 0;
+    font-size: 1rem;
+}
+
+.vestimenta-final {
+    margin-top: 20px;
+    padding: 15px;
+    background: #ffe3d2;
+    border-radius: 12px;
+}
+
+@media (max-width: 600px) {
+    .vestimenta-conteudo h2 {
+        font-size: 1.6rem;
+    }
+
+    .secao-vestimenta {
+        padding: 25px 14px;
+    }
+}
 
     * {
       box-sizing: border-box
@@ -435,16 +512,44 @@
       <p class="dino-caption">O Dino já está esperando para brincar com você! 🦕</p><span class="mascot-sticker left"
         aria-hidden="true">🦖</span>
     </section>
-    <section class="section">
-      <h2>🧡 Vista-se a caráter!</h2>
-      <p>A festa será temática! Entre no clima dos Flintstones e venha com uma roupa inspirada na Idade da Pedra.</p>
-      <div class="note">As fantasias da <b>Wilma (branca)</b> e do <b>Fred (laranja)</b> são exclusivas dos papais da
-        Júlia. Para os convidados, vale criar seu próprio look pré-histórico!</div><span class="mascot-sticker right"
-        aria-hidden="true">🧒🏻</span>
-    </section>
+    <section id="vestimenta" class="secao-vestimenta">
+    <div class="vestimenta-conteudo">
+        <span class="vestimenta-detalhe">🦴 🪨 🦖</span>
+
+        <h2>Venha no clima dos Flintstones!</h2>
+
+        <p>
+            Entre na brincadeira e venha vestido com seu melhor
+            visual pré-histórico! Vale usar roupas coloridas,
+            estampas de pedrinhas e acessórios divertidos.
+        </p>
+
+        <img
+            src="Inspiração de Roupas Flintstones em Família (1).png"
+            alt="Inspiração de roupas Flintstones para adultos e crianças"
+            class="imagem-vestimenta"
+        >
+
+        <div class="vestimenta-dicas">
+            <h3>Algumas dicas para montar seu look:</h3>
+
+            <ul>
+                <li>🪨 Roupas com estampas de pedrinhas</li>
+                <li>🦴 Colares, cintos e acessórios rústicos</li>
+                <li>🎨 Cores como laranja, marrom, verde, amarelo e roxo</li>
+                <li>👨‍👩‍👧‍👦 Looks criativos para toda a família!</li>
+            </ul>
+        </div>
+
+        <p class="vestimenta-final">
+            <strong>Importante:</strong> As roupas do Fred e da Wilma
+            ficam reservadas para os papais! ❤️
+        </p>
+    </div>
+</section>
     <section class="section">
       <h2>🎁 Um carinho para a Júlia</h2>
-      <div class="note gift">Sugestão de presente: <b>roupinha tamanho 2 anos</b>. Sua presença já será uma alegria
+      <div class="note gift">Sugestão de presente: <b>Roupinha tamanho 2 anos, ou se preferir sapato, a numerações é 20</b>. Sua presença já será uma alegria
         enorme!</div><span class="mascot-sticker mid" aria-hidden="true">🦕</span>
     </section>
     <section class="section" id="confirmar">
